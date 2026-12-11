@@ -3,24 +3,54 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="橘子短剧" />
-    <meta name="theme-color" content="#ff7a18" />
+    <meta name="theme-color" content="#0c0b0a" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#0c0b0a" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0c0b0a" />
     <meta name="description" content="橘子短剧：一瓣橘子，一部好剧。免费竖屏短剧，安装到 iPhone 主屏幕全屏观看。" />
     <link rel="apple-touch-icon" href="./icon.png" />
     <title>橘子短剧 — 安装</title>
     <style>
-      :root { --brand: #ff7a18; }
+      :root { --brand: #ff7a18; --bg: #0c0b0a; }
       * { box-sizing: border-box; }
-      html, body { margin: 0; min-height: 100%; }
+      html {
+        background: var(--bg);
+        height: 100%;
+        height: 100dvh;
+        height: -webkit-fill-available;
+      }
       body {
+        margin: 0;
+        min-height: 100%;
+        min-height: 100dvh;
+        min-height: -webkit-fill-available;
         font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
         color: #f8f4ef;
+        background: var(--bg);
+      }
+      .bg {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        pointer-events: none;
         background:
           radial-gradient(900px 480px at 50% -8%, rgba(255, 179, 71, 0.45), transparent 52%),
           linear-gradient(180deg, #2a1408 0%, #0c0b0a 46%);
-        padding: env(safe-area-inset-top) 28px 36px;
       }
-      .wrap { max-width: 390px; margin: 56px auto 0; text-align: center; }
+      .wrap {
+        position: relative;
+        z-index: 1;
+        max-width: 390px;
+        margin: 0 auto;
+        text-align: center;
+        padding:
+          max(56px, calc(env(safe-area-inset-top, 0px) + 28px))
+          28px
+          max(36px, calc(env(safe-area-inset-bottom, 0px) + 24px));
+      }
       h1 { font-size: 34px; letter-spacing: 0.06em; margin: 16px 0 8px; }
       .lead { margin: 0; color: #ffd7a8; font-size: 18px; font-weight: 650; }
       .desc { margin: 16px 0 0; color: #b9aea3; font-size: 14px; line-height: 1.7; }
@@ -35,6 +65,7 @@
     </style>
   </head>
   <body>
+    <div class="bg" aria-hidden="true"></div>
     <div class="wrap">
       <svg width="112" height="112" viewBox="0 0 128 128" fill="none" aria-hidden="true">
         <defs>
