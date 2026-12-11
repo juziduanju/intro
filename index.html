@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+    <meta name="apple-mobile-web-app-title" content="橘子短剧" />
+    <meta name="theme-color" content="#ff7a18" />
+    <meta name="description" content="橘子短剧：一瓣橘子，一部好剧。免费竖屏短剧，安装到 iPhone 主屏幕全屏观看。" />
+    <link rel="apple-touch-icon" href="./icon.png" />
+    <title>橘子短剧 — 安装</title>
+    <style>
+      :root { --brand: #ff7a18; }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; min-height: 100%; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+        color: #f8f4ef;
+        background:
+          radial-gradient(900px 480px at 50% -8%, rgba(255, 179, 71, 0.45), transparent 52%),
+          linear-gradient(180deg, #2a1408 0%, #0c0b0a 46%);
+        padding: env(safe-area-inset-top) 28px 36px;
+      }
+      .wrap { max-width: 390px; margin: 56px auto 0; text-align: center; }
+      h1 { font-size: 34px; letter-spacing: 0.06em; margin: 16px 0 8px; }
+      .lead { margin: 0; color: #ffd7a8; font-size: 18px; font-weight: 650; }
+      .desc { margin: 16px 0 0; color: #b9aea3; font-size: 14px; line-height: 1.7; }
+      ul { list-style: none; padding: 0; margin: 22px 0; color: #eee; font-size: 14px; line-height: 2; }
+      .btn {
+        display: block; width: 100%; text-decoration: none; text-align: center;
+        background: linear-gradient(180deg, #ffb347, #ff7a18);
+        color: #1a0e06; font-weight: 750; font-size: 17px;
+        border-radius: 16px; padding: 15px 18px;
+      }
+      .steps { color: #9a8f82; font-size: 12px; line-height: 1.6; margin: 14px 0 20px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <svg width="112" height="112" viewBox="0 0 128 128" fill="none" aria-hidden="true">
+        <defs>
+          <radialGradient id="pulp" cx="38%" cy="32%" r="70%">
+            <stop offset="0%" stop-color="#ffd089" />
+            <stop offset="42%" stop-color="#ff9a2e" />
+            <stop offset="100%" stop-color="#e65c00" />
+          </radialGradient>
+          <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#b6e35b" />
+            <stop offset="100%" stop-color="#3d8b2e" />
+          </linearGradient>
+        </defs>
+        <circle cx="64" cy="72" r="42" fill="url(#pulp)" />
+        <ellipse cx="50" cy="56" rx="14" ry="9" fill="#fff6e8" opacity="0.45" />
+        <path d="M64 34c0 10 6 16 14 18-2-12 4-24 16-30-16 2-30 6-30 12Z" fill="url(#leaf)" />
+        <path d="M78 28c6-1 12 2 16 7" stroke="#2f6b24" stroke-width="2.2" stroke-linecap="round" />
+        <circle cx="64" cy="72" r="41" stroke="#c24a00" stroke-width="2" opacity="0.35" />
+        <circle cx="64" cy="72" r="5" fill="#ffe7b8" opacity="0.8" />
+      </svg>
+      <h1>橘子短剧</h1>
+      <p class="lead">一瓣橘子，一部好剧。</p>
+      <p class="desc">
+        橘子短剧是一款竖屏短剧应用。上下滑发现新剧，在剧场按题材找剧，追剧记录保存在本机。
+        请先下载安装到主屏幕，不要直接当普通网页打开。
+      </p>
+      <ul>
+        <li>沉浸式单列推荐，边走边看</li>
+        <li>剧场找剧 · 开源测试片源</li>
+        <li>安装后全屏，像独立 App 一样用</li>
+      </ul>
+      <a class="btn" href="./webclip.mobileconfig">下载并安装到主屏幕</a>
+      <p class="steps">
+        必须用 <strong>Safari</strong> 打开 → 点上方按钮允许下载描述文件 → 打开「设置」安装 → 回主屏幕点「橘子短剧」。
+        短剧只能通过主屏幕图标打开，浏览器里无法观看。
+      </p>
+    </div>
+  </body>
+</html>
